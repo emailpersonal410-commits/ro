@@ -1,0 +1,461 @@
+/*==================================================
+    STORY WORLD ANIMATIONS
+==================================================*/
+
+/*==============================
+    FADE UP
+==============================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    FADE IN
+==============================*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/*==============================
+    FLOAT
+==============================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/*==============================
+    GLOW
+==============================*/
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(229,188,130,.15);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 40px rgba(229,188,130,.35);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(229,188,130,.15);
+
+    }
+
+}
+
+/*==============================
+    PULSE
+==============================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==============================
+    ROTATE
+==============================*/
+
+@keyframes rotateSlow{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==============================
+    SLIDE LEFT
+==============================*/
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==============================
+    SLIDE RIGHT
+==============================*/
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==============================
+    SCALE IN
+==============================*/
+
+@keyframes scaleIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==============================
+    HERO
+==============================*/
+
+.hero-content{
+
+    animation:
+
+    fadeUp .9s ease forwards;
+
+}
+
+.phone{
+
+    animation:
+
+    floating 6s ease-in-out infinite;
+
+}
+
+/*==============================
+    CARDS
+==============================*/
+
+.story-card{
+
+    animation:
+
+    fadeUp .8s ease forwards;
+
+}
+
+.story-card:nth-child(2){
+
+    animation-delay:.15s;
+
+}
+
+.story-card:nth-child(3){
+
+    animation-delay:.30s;
+
+}
+
+.story-card:nth-child(4){
+
+    animation-delay:.45s;
+
+}
+
+/*==============================
+    BUTTON
+==============================*/
+
+.btn-primary{
+
+    animation:
+
+    pulse 4s infinite;
+
+}
+
+/*==============================
+    LOGO
+==============================*/
+
+.logo{
+
+    animation:
+
+    glow 5s infinite;
+
+}
+
+/*==============================
+    PHONE HOVER
+==============================*/
+
+.phone{
+
+    transition:
+
+    transform .5s ease,
+
+    box-shadow .5s ease;
+
+}
+
+.phone:hover{
+
+    transform:
+
+    rotate(-2deg)
+
+    translateY(-10px);
+
+    box-shadow:
+
+    0 45px 90px rgba(0,0,0,.75);
+
+}
+
+/*==============================
+    CARD HOVER
+==============================*/
+
+.story-card{
+
+    overflow:hidden;
+
+}
+
+.story-card img{
+
+    transition:
+
+    transform .6s ease;
+
+}
+
+.story-card:hover img{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+/*==============================
+    BUTTON HOVER
+==============================*/
+
+.btn-primary{
+
+    transition:
+
+    all .35s ease;
+
+}
+
+.btn-primary:hover{
+
+    transform:
+
+    translateY(-5px);
+
+}
+
+/*==============================
+    NAV LINKS
+==============================*/
+
+.header-content nav a{
+
+    transition:
+
+    color .3s ease;
+
+}
+
+/*==============================
+    SIDEBAR ICONS
+==============================*/
+
+.sidebar nav a,
+
+.sidebar nav button{
+
+    transition:
+
+    all .35s ease;
+
+}
+
+/*==============================
+    SCROLL REVEAL
+==============================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:
+
+    opacity .8s ease,
+
+    transform .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==============================
+    IMAGE FADE
+==============================*/
+
+.fade-image{
+
+    animation:
+
+    fadeIn 1.5s ease;
+
+}
+
+/*==============================
+    TEXT REVEAL
+==============================*/
+
+.reveal-text{
+
+    overflow:hidden;
+
+}
+
+.reveal-text span{
+
+    display:block;
+
+    animation:
+
+    slideRight .8s ease;
+
+}
+
+/*==============================
+    PAGE TRANSITION
+==============================*/
+
+body{
+
+    animation:
+
+    fadeIn .8s ease;
+
+}

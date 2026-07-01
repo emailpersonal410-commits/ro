@@ -1,0 +1,259 @@
+/* ==========================================
+   STORY WORLD DESIGN SYSTEM
+========================================== */
+
+:root{
+
+    /* ===========================
+       COLORS
+    ============================ */
+
+    --bg:#090B10;
+
+    --surface:#11151D;
+
+    --surface-light:#161B25;
+
+    --card:#151922;
+
+    --gold:#E5BC82;
+
+    --gold-dark:#cfa76c;
+
+    --white:#F7EFE6;
+
+    --text:#F7EFE6;
+
+    --text-light:#CFC7BD;
+
+    --gray:#A8A8A8;
+
+    --border:rgba(255,255,255,.08);
+
+    --glass:rgba(255,255,255,.05);
+
+    --overlay:rgba(0,0,0,.55);
+
+    --success:#4CAF50;
+
+    --danger:#FF5B5B;
+
+    --shadow:
+
+        0 15px 45px rgba(0,0,0,.35);
+
+    --shadow-hover:
+
+        0 30px 70px rgba(0,0,0,.45);
+
+    --gold-shadow:
+
+        0 0 35px rgba(229,188,130,.25);
+
+    /* ===========================
+       TYPOGRAPHY
+    ============================ */
+
+    --font-heading:'Playfair Display', serif;
+
+    --font-body:'Inter', sans-serif;
+
+    --hero-size:72px;
+
+    --heading-xl:56px;
+
+    --heading-lg:42px;
+
+    --heading-md:32px;
+
+    --heading-sm:24px;
+
+    --text-lg:22px;
+
+    --text-md:18px;
+
+    --text:16px;
+
+    --text-sm:14px;
+
+    --text-xs:12px;
+
+    --line-height:1.8;
+
+    /* ===========================
+       SPACING
+    ============================ */
+
+    --space-xs:6px;
+
+    --space-sm:12px;
+
+    --space-md:20px;
+
+    --space-lg:40px;
+
+    --space-xl:60px;
+
+    --space-xxl:90px;
+
+    --space-section:120px;
+
+    /* ===========================
+       RADIUS
+    ============================ */
+
+    --radius-sm:10px;
+
+    --radius-md:18px;
+
+    --radius-lg:26px;
+
+    --radius-xl:36px;
+
+    --radius-pill:999px;
+
+    /* ===========================
+       LAYOUT
+    ============================ */
+
+    --sidebar-width:80px;
+
+    --container:1400px;
+
+    --reader-width:820px;
+
+    --hero-height:720px;
+
+    --phone-width:350px;
+
+    --phone-height:720px;
+
+    /* ===========================
+       TRANSITIONS
+    ============================ */
+
+    --fast:.25s ease;
+
+    --normal:.4s ease;
+
+    --slow:.6s ease;
+
+}
+
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+body.light{
+
+    --bg:#F7F5F1;
+
+    --surface:#FFFFFF;
+
+    --surface-light:#F2F2F2;
+
+    --card:#FFFFFF;
+
+    --white:#181818;
+
+    --text:#181818;
+
+    --text-light:#444;
+
+    --gray:#666;
+
+    --border:rgba(0,0,0,.08);
+
+    --glass:rgba(255,255,255,.65);
+
+    --overlay:rgba(255,255,255,.15);
+
+    --shadow:
+
+        0 12px 30px rgba(0,0,0,.08);
+
+    --shadow-hover:
+
+        0 18px 45px rgba(0,0,0,.12);
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:var(--font-body);
+
+    transition:background .4s ease,color .4s ease;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:none;
+
+    font-family:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+input{
+
+    border:none;
+
+    outline:none;
+
+    font-family:inherit;
+
+}

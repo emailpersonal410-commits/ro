@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+My Library | Story World
+
+</title>
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+LOADING SCREEN
+==========================================-->
+
+<div class="loading-screen">
+
+<div class="loader-logo">
+
+STORY WORLD
+
+</div>
+
+<div class="loader-line"></div>
+
+</div>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+SW
+
+</div>
+
+<nav>
+
+<a href="index.html">
+
+🏠
+
+</a>
+
+<a href="stories.html">
+
+📚
+
+</a>
+
+<a
+href="favorites.html"
+class="active">
+
+❤️
+
+</a>
+
+<button id="themeToggle">
+
+🌙
+
+</button>
+
+</nav>
+
+</aside>
+
+<div class="page">
+
+<header>
+
+<div class="header-content">
+
+<h3>
+
+Story World
+
+</h3>
+
+<nav>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+<a href="stories.html">
+
+Stories
+
+</a>
+
+<a href="favorites.html">
+
+Library
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<!--=========================================
+HERO
+==========================================-->
+
+<section class="library-hero favorite-hero">
+
+<div class="library-overlay"></div>
+
+<div class="library-content">
+
+<span class="tag">
+
+PERSONAL LIBRARY
+
+</span>
+
+<h1>
+
+Your Reading Journey
+
+</h1>
+
+<p>
+
+Every story you save becomes part of your personal universe.
+
+Continue reading where you stopped, unlock achievements,
+and build your legendary collection.
+
+</p>
+
+<a
+href="stories.html"
+class="btn-primary">
+
+Discover Stories →
+
+</a>
+
+</div>
+
+</section>
+
+<!--=========================================
+STATISTICS
+==========================================-->
+
+<section class="statistics">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div class="stat-card">
+
+<h2 id="totalFavorites">
+
+0
+
+</h2>
+
+<p>
+
+Favorite Stories
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 id="completedStories">
+
+0
+
+</h2>
+
+<p>
+
+Completed
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 id="readingHours">
+
+0
+
+</h2>
+
+<p>
+
+Hours Read
+
+</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 id="achievementCount">
+
+0
+
+</h2>
+
+<p>
+
+Achievements
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+CONTINUE READING
+==========================================-->
+
+<section class="continue-reading">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+CONTINUE
+
+</span>
+
+<h2>
+
+Continue Reading
+
+</h2>
+
+</div>
+
+<div class="continue-card">
+
+<div class="continue-image">
+
+<img
+
+src="assets/images/covers/story-01.jpg"
+
+alt="Continue Reading"
+
+id="continueImage">
+
+</div>
+
+<div class="continue-content">
+
+<span id="continueCategory">
+
+Fantasy
+
+</span>
+
+<h2 id="continueTitle">
+
+The Last Library
+
+</h2>
+
+<p>
+
+Resume exactly where you stopped reading.
+
+Your progress is automatically saved.
+
+</p>
+
+<div class="progress-wrapper">
+
+<div class="progress-bar">
+
+<div
+
+id="readingProgress"
+
+class="progress-fill"
+
+style="width:45%;">
+
+</div>
+
+</div>
+
+<p>
+
+45% Completed
+
+</p>
+
+</div>
+
+<a
+
+href="reader.html?id=1"
+
+id="continueButton"
+
+class="btn-primary">
+
+Continue Reading →
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+READING STREAK
+==========================================-->
+
+<section class="reading-streak">
+
+<div class="container">
+
+<div class="streak-card">
+
+<div class="streak-icon">
+
+🔥
+
+</div>
+
+<div>
+
+<h2>
+
+Reading Streak
+
+</h2>
+
+<p>
+
+Keep reading every day to maintain your streak.
+
+</p>
+
+</div>
+
+<div class="streak-number">
+
+<span id="streakDays">
+
+5
+
+</span>
+
+<small>
+
+Days
+
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+ACHIEVEMENTS
+==========================================-->
+
+<section class="achievements">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+ACHIEVEMENTS
+
+</span>
+
+<h2>
+
+Unlocked Rewards
+
+</h2>
+
+</div>
+
+<div class="achievement-grid">
+
+<div class="achievement-card">
+
+<div class="achievement-icon">
+
+🏆
+
+</div>
+
+<h3>
+
+First Story
+
+</h3>
+
+<p>
+
+Finished your very first story.
+
+</p>
+
+</div>
+
+<div class="achievement-card">
+
+<div class="achievement-icon">
+
+📚
+
+</div>
+
+<h3>
+
+Book Explorer
+
+</h3>
+
+<p>
+
+Saved five stories to your library.
+
+</p>
+
+</div>
+
+<div class="achievement-card">
+
+<div class="achievement-icon">
+
+⭐
+
+</div>
+
+<h3>
+
+Legend Reader
+
+</h3>
+
+<p>
+
+Read over 50,000 words.
+
+</p>
+
+</div>
+
+<div class="achievement-card">
+
+<div class="achievement-icon">
+
+🚀
+
+</div>
+
+<h3>
+
+Sci-Fi Master
+
+</h3>
+
+<p>
+
+Completed every science fiction story.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+MY LIBRARY
+==========================================-->
+
+<section class="featured">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+LIBRARY
+
+</span>
+
+<h2>
+
+Favorite Stories
+
+</h2>
+
+</div>
+
+<div
+
+id="favoritesContainer"
+
+class="story-grid">
+
+<!-- Generated Automatically -->
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+READING INSIGHTS
+==========================================-->
+
+<section class="reading-insights">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+INSIGHTS
+
+</span>
+
+<h2>
+
+Your Reading Insights
+
+</h2>
+
+</div>
+
+<div class="insight-grid">
+
+<div class="insight-card">
+
+<h3>
+
+Favorite Category
+
+</h3>
+
+<h1 id="favoriteCategory">
+
+Technology
+
+</h1>
+
+<p>
+
+Based on your reading history.
+
+</p>
+
+</div>
+
+<div class="insight-card">
+
+<h3>
+
+Words Read
+
+</h3>
+
+<h1 id="wordsRead">
+
+0
+
+</h1>
+
+<p>
+
+Every page builds your journey.
+
+</p>
+
+</div>
+
+<div class="insight-card">
+
+<h3>
+
+Current Level
+
+</h3>
+
+<h1>
+
+Explorer
+
+</h1>
+
+<p>
+
+Complete more stories to level up.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+FEATURED QUOTE
+==========================================-->
+
+<section class="library-quote">
+
+<div class="container">
+
+<div class="quote-box">
+
+<h2>
+
+"A reader lives a thousand lives before he dies."
+
+</h2>
+
+<p>
+
+Every chapter is another universe waiting to be explored.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+RECENTLY OPENED
+==========================================-->
+
+<section class="recently-opened">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+HISTORY
+
+</span>
+
+<h2>
+
+Recently Opened
+
+</h2>
+
+</div>
+
+<div
+
+id="recentStories"
+
+class="story-grid">
+
+<!-- JavaScript -->
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+NEWSLETTER
+==========================================-->
+
+<section class="newsletter">
+
+<div class="container">
+
+<div class="newsletter-card">
+
+<h2>
+
+Never Miss A New Story
+
+</h2>
+
+<p>
+
+Story World continues expanding with legendary adventures.
+
+</p>
+
+<div class="newsletter-buttons">
+
+<a href="stories.html"
+
+class="btn-primary">
+
+Explore Library →
+
+</a>
+
+<a href="index.html"
+
+class="btn-secondary">
+
+Home
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+</section>
+<script src="js/stories.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/app.js"></script>
+<script src="js/navigation.js"></script>
+
+<script src="js/stories.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/effects.js"></script>
+
+</body>
+</html>

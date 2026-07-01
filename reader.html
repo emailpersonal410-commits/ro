@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Story Reader | Story World
+
+</title>
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+LOADER
+==========================================-->
+
+<div class="loading-screen">
+
+<div class="loader-logo">
+
+STORY WORLD
+
+</div>
+
+<div class="loader-line"></div>
+
+</div>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+SW
+
+</div>
+
+<nav>
+
+<a href="index.html">
+
+🏠
+
+</a>
+
+<a href="stories.html">
+
+📚
+
+</a>
+
+<a href="favorites.html">
+
+❤️
+
+</a>
+
+<button id="themeToggle">
+
+🌙
+
+</button>
+
+</nav>
+
+</aside>
+
+<!--=========================================
+MAIN PAGE
+==========================================-->
+
+<div class="page">
+
+<header>
+
+<div class="header-content">
+
+<h3>
+
+Story World
+
+</h3>
+
+<nav>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+<a href="stories.html">
+
+Stories
+
+</a>
+
+<a href="favorites.html">
+
+Library
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<!--=========================================
+READER HERO
+==========================================-->
+
+<section
+class="reader-hero">
+
+<div class="reader-overlay"></div>
+
+<div class="reader-content">
+
+<span
+id="storyCategory"
+class="tag">
+
+Fantasy
+
+</span>
+
+<h1
+id="storyTitle">
+
+The Last Library
+
+</h1>
+
+<p
+id="storyDescription">
+
+Some books should never be opened...
+
+until the day they choose their reader.
+
+</p>
+
+<div class="reader-info">
+
+<div>
+
+⭐
+
+<span id="storyRating">
+
+4.9
+
+</span>
+
+</div>
+
+<div>
+
+⏱
+
+<span id="storyTime">
+
+8 min read
+
+</span>
+
+</div>
+
+<div>
+
+👁
+
+<span id="storyReaders">
+
+1,248 Readers
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+READING PROGRESS
+==========================================-->
+
+<section class="reading-progress">
+
+<div class="container">
+
+<div class="progress-bar">
+
+<div
+
+id="readerProgress"
+
+class="progress-fill"
+
+style="width:0%;">
+
+</div>
+
+</div>
+
+<div class="progress-details">
+
+<span>
+
+Reading Progress
+
+</span>
+
+<strong
+id="progressText">
+
+0%
+
+</strong>
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+READING CONTROLS
+==========================================-->
+
+<section class="reader-toolbar">
+
+<div class="container">
+
+<div class="toolbar">
+
+<div class="toolbar-left">
+
+<button
+id="decreaseFont"
+class="tool-btn">
+
+A-
+
+</button>
+
+<button
+id="increaseFont"
+class="tool-btn">
+
+A+
+
+</button>
+
+<button
+id="fullscreenBtn"
+class="tool-btn">
+
+⛶
+
+</button>
+
+</div>
+
+<div class="toolbar-center">
+
+<span>
+
+Chapter
+
+</span>
+
+<strong id="chapterNumber">
+
+1 of 5
+
+</strong>
+
+</div>
+
+<div class="toolbar-right">
+
+<button
+id="bookmarkStory"
+class="tool-btn">
+
+❤
+
+</button>
+
+<button
+id="shareStory"
+class="tool-btn">
+
+↗
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+BOOK READER
+==========================================-->
+
+<section class="reader-section">
+
+<div class="container">
+
+<article
+id="readerArticle"
+class="reader-book">
+
+<header class="chapter-header">
+
+<span
+id="chapterTag"
+class="chapter-tag">
+
+CHAPTER ONE
+
+</span>
+
+<h1
+id="chapterTitle">
+
+The Door That Never Closed
+
+</h1>
+
+<p
+id="chapterSubtitle">
+
+Every legendary journey begins with one impossible decision.
+
+</p>
+
+</header>
+
+<div
+id="chapterContent"
+class="chapter-content">
+
+<p>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
+interdum tincidunt nisi, sed placerat velit volutpat vel.
+
+Replace this placeholder with the actual chapter content.
+
+</p>
+
+<p>
+
+Story World will automatically load each chapter using
+JavaScript.
+
+Every chapter is beautifully formatted for long reading sessions.
+
+</p>
+
+<p>
+
+The typography, spacing and reading width are carefully designed
+to feel like a premium printed novel.
+
+</p>
+
+<p>
+
+This is only placeholder content while we build the engine.
+
+</p>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<!--=========================================
+READING INFORMATION
+==========================================-->
+
+<section class="reading-info">
+
+<div class="container">
+
+<div class="reading-card">
+
+<div>
+
+<h3>
+
+Estimated Reading
+
+</h3>
+
+<p id="estimatedReading">
+
+8 Minutes
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Words
+
+</h3>
+
+<p id="wordCount">
+
+2,150
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Current Chapter
+
+</h3>
+
+<p id="currentChapter">
+
+1 / 5
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+CHAPTER NAVIGATION
+==========================================-->
+
+<section class="chapter-navigation">
+
+<div class="container">
+
+<div class="navigation-grid">
+
+<div class="chapter-card previous">
+
+<small>
+
+Previous Chapter
+
+</small>
+
+<h3 id="previousTitle">
+
+Introduction
+
+</h3>
+
+<button
+id="previousChapter"
+class="nav-button">
+
+← Previous
+
+</button>
+
+</div>
+
+<div class="chapter-card center-card">
+
+<div class="chapter-circle">
+
+<span id="chapterDisplay">
+
+01
+
+</span>
+
+</div>
+
+<h2>
+
+Chapter Progress
+
+</h2>
+
+<p>
+
+Complete every chapter to unlock the next one.
+
+</p>
+
+</div>
+
+<div class="chapter-card next">
+
+<small>
+
+Next Chapter
+
+</small>
+
+<h3 id="nextTitle">
+
+The Hidden Door
+
+</h3>
+
+<button
+id="nextChapter"
+class="nav-button">
+
+Next →
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+TABLE OF CONTENTS
+==========================================-->
+
+<section class="table-of-contents">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+CONTENTS
+
+</span>
+
+<h2>
+
+Story Chapters
+
+</h2>
+
+</div>
+
+<div class="toc-grid">
+
+<button class="toc-item active" data-chapter="1">
+
+<span>
+
+01
+
+</span>
+
+<div>
+
+<h3>
+
+The Door That Never Closed
+
+</h3>
+
+<p>
+
+Beginning
+
+</p>
+
+</div>
+
+</button>
+
+<button class="toc-item" data-chapter="2">
+
+<span>
+
+02
+
+</span>
+
+<div>
+
+<h3>
+
+Whispers Between Shelves
+
+</h3>
+
+<p>
+
+Discovery
+
+</p>
+
+</div>
+
+</button>
+
+<button class="toc-item" data-chapter="3">
+
+<span>
+
+03
+
+</span>
+
+<div>
+
+<h3>
+
+The Forgotten Keeper
+
+</h3>
+
+<p>
+
+Conflict
+
+</p>
+
+</div>
+
+</button>
+
+<button class="toc-item" data-chapter="4">
+
+<span>
+
+04
+
+</span>
+
+<div>
+
+<h3>
+
+The Final Key
+
+</h3>
+
+<p>
+
+Climax
+
+</p>
+
+</div>
+
+</button>
+
+<button class="toc-item" data-chapter="5">
+
+<span>
+
+05
+
+</span>
+
+<div>
+
+<h3>
+
+A New Beginning
+
+</h3>
+
+<p>
+
+Ending
+
+</p>
+
+</div>
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+READ MORE
+==========================================-->
+
+<section class="more-stories">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+EXPLORE
+
+</span>
+
+<h2>
+
+Discover More Stories
+
+</h2>
+
+</div>
+
+<div
+id="relatedStories"
+class="story-grid">
+
+<!-- Generated by JavaScript -->
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+READING TOOLS
+==========================================-->
+
+<section class="reader-tools">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="tag">
+
+TOOLS
+
+</span>
+
+<h2>
+
+Personal Reading Space
+
+</h2>
+
+</div>
+
+<div class="tools-grid">
+
+<!-- Reading Settings -->
+
+<div class="tool-panel">
+
+<h3>
+
+Reading Settings
+
+</h3>
+
+<div class="setting">
+
+<label>
+
+Font Size
+
+</label>
+
+<div class="setting-buttons">
+
+<button id="fontSmall">
+
+A-
+
+</button>
+
+<button id="fontNormal">
+
+A
+
+</button>
+
+<button id="fontLarge">
+
+A+
+
+</button>
+
+</div>
+
+</div>
+
+<div class="setting">
+
+<label>
+
+Reading Width
+
+</label>
+
+<div class="setting-buttons">
+
+<button id="widthNarrow">
+
+Narrow
+
+</button>
+
+<button id="widthMedium">
+
+Medium
+
+</button>
+
+<button id="widthWide">
+
+Wide
+
+</button>
+
+</div>
+
+</div>
+
+<div class="setting">
+
+<label>
+
+Reading Theme
+
+</label>
+
+<div class="setting-buttons">
+
+<button id="themeDark">
+
+Dark
+
+</button>
+
+<button id="themeSepia">
+
+Sepia
+
+</button>
+
+<button id="themeLight">
+
+Light
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Statistics -->
+
+<div class="tool-panel">
+
+<h3>
+
+Reading Statistics
+
+</h3>
+
+<div class="stats-list">
+
+<div class="stat-row">
+
+<span>
+
+Reading Time
+
+</span>
+
+<strong id="readingTimeLive">
+
+00:00
+
+</strong>
+
+</div>
+
+<div class="stat-row">
+
+<span>
+
+Words Read
+
+</span>
+
+<strong id="wordsReadLive">
+
+0
+
+</strong>
+
+</div>
+
+<div class="stat-row">
+
+<span>
+
+Current Progress
+
+</span>
+
+<strong id="progressLive">
+
+0%
+
+</strong>
+
+</div>
+
+<div class="stat-row">
+
+<span>
+
+Average Speed
+
+</span>
+
+<strong>
+
+230 WPM
+
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Notes -->
+
+<div class="tool-panel">
+
+<h3>
+
+Reading Notes
+
+</h3>
+
+<textarea
+
+id="readerNotes"
+
+placeholder="Write notes while reading...">
+
+</textarea>
+
+<button
+
+id="saveNotes"
+
+class="btn-primary">
+
+Save Notes
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+QUOTE
+==========================================-->
+
+<section class="chapter-quote">
+
+<div class="container">
+
+<div class="quote-card">
+
+<h2>
+
+"A story only becomes alive when someone turns the page."
+
+</h2>
+
+<p>
+
+Continue your journey below.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<script src="js/stories.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reader.js"></script>
+<script src="js/navigation.js"></script>
+</body>
+</html>
